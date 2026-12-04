@@ -1,6 +1,6 @@
 # claude-bughunter-rewritten
 
-Sanitized, rewritten bug-bounty hunting skills for Muse — adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (content licensed CC BY 4.0; code MIT). The 85 source skill files were fetched as text, scanned, stripped of executable/scanner-spray/exfiltration content, and distilled into 10 concise skills aligned with a strict own-accounts-only, no-scanner-spray, verified-findings-only methodology.
+Sanitized, rewritten bug-bounty hunting skills for Muse — adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (content licensed CC BY 4.0; code MIT). The 85 source skill files were fetched as text, scanned, stripped of executable/scanner-spray/exfiltration content, and distilled into 11 concise skills aligned with a strict own-accounts-only, no-scanner-spray, verified-findings-only methodology.
 
 ## Source
 
@@ -10,7 +10,7 @@ Sanitized, rewritten bug-bounty hunting skills for Muse — adapted from [elemen
 
 ## What was done
 
-All 85 SKILL.md files were fetched as text via the GitHub API (read-only GETs). No script, installer, or CLI from the repo was executed. The material was then **rewritten and consolidated** into 10 Muse custom skills under `~/workspace/custom-skills/`, distilled in our own words and aligned with rustam's standing hunt rules:
+All 85 SKILL.md files were fetched as text via the GitHub API (read-only GETs). No script, installer, or CLI from the repo was executed. The material was then **rewritten and consolidated** into 11 Muse custom skills under `~/workspace/custom-skills/`, distilled in our own words and aligned with rustam's standing hunt rules:
 
 - Test only in-scope targets, only with own test accounts/stores.
 - No payload-spray scanners; targeted manual/API-script testing at low request rates.
@@ -54,8 +54,9 @@ All 85 SKILL.md files were fetched as text via the GitHub API (read-only GETs). 
 | `bb_cloud_infra` | Cloud storage/IAM, K8s/Docker, CI/CD, VPN/appliance fingerprinting, framework checks, TLS/DNS, supply-chain recon |
 | `bb_reporting` | 7-question validation gate, severity/CVSS, Bugcrowd VRT, report structure, evidence hygiene |
 | `bb_ai_llm` | Prompt injection (direct/indirect), tool-use abuse, exfiltration channels, RAG/vector weaknesses, agentic authorization |
+| `bb_hacktivity_patterns` | Proven discovery methods, test patterns, and chaining tricks distilled from public HackerOne disclosed reports (hacktivity), plus report-writing patterns |
 
-Each skill carries the footer: "Adapted from elementalsouls/Claude-BugHunter (CC BY 4.0), rewritten for Muse."
+The 10 Claude-BugHunter-derived skills carry the footer: "Adapted from elementalsouls/Claude-BugHunter (CC BY 4.0), rewritten for Muse." `bb_hacktivity_patterns` carries: "Distilled from public HackerOne disclosed reports (hacktivity), rewritten for Muse."
 
 ## Publication
 
